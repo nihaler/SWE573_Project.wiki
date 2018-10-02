@@ -26,3 +26,12 @@ _Standard API will be used, and it has two types:_
 **Things to be careful**<br>
 
 * API usage is rate limited
+* Parameter values should be converted to UTF-8 and URL encoded
+* The page parameter begins at 1, not 0.
+* There are pagination limits
+
+**Things to be searched further**<br>
+
+* There are Twitter API libraries for almost any language
+
+
