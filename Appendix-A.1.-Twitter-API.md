@@ -5,3 +5,16 @@ More details can be find under the below link:<br>
 ***
 
 ### **Research Notes**
+
+**What do I want to build**<br>
+* Listen in real-time for Tweets of interest?
+* Conduct historical research and search from Twitter's massive archive of publicly-available Tweets posted
+* Measure how your Tweets or account are engaged with
+
+
+**Twitter API Types**<br>
+* Standard APIs
+* Premium APIs
+* Enterprise APIs
+* Ads APIs
+* Twitter for websites
