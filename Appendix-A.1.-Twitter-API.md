@@ -20,7 +20,7 @@ More details can be find under the below link:<br>
 * Twitter for websites
 
 _Standard API will be used, and it has two types:_
-* REST API
+* REST API (Representational State Transfer): Twitter APIs use the JSON data format for responses (and in some cases, for requests)
 * Streaming API
 
 
