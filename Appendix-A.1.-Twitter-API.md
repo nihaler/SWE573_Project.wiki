@@ -7,7 +7,7 @@ More details can be find under the below link:<br>
 ### **Research Notes**
 
 **What do I want to build**<br>
-* Listen in real-time for Tweets of interest?
+* Listen in real-time for Tweets of interest
 * Conduct historical research and search from Twitter's massive archive of publicly-available Tweets posted
 * Measure how your Tweets or account are engaged with
 
@@ -18,3 +18,10 @@ More details can be find under the below link:<br>
 * Enterprise APIs
 * Ads APIs
 * Twitter for websites
+
+_Standard API will be used, and it has two types:_
+* REST API
+* Streaming API
+
+
+
