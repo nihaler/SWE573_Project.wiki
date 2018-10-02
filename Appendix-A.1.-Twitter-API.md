@@ -36,6 +36,6 @@ _Standard API will be used, and it has two types:_
 
 **How to apply**<br>
 * Apply for a developer account?
-* Apply for twitter for education?
+* Apply for twitter for education? ([Go to details](https://developer.twitter.com/en/docs/basics/developer-portal/guides/twitter-for-education))
 
 
