@@ -23,5 +23,6 @@ _Standard API will be used, and it has two types:_
 * REST API (Representational State Transfer): Twitter APIs use the JSON data format for responses (and in some cases, for requests)
 * Streaming API
 
+**Things to be careful**<br>
 
-
+* API usage is rate limited
