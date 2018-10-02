@@ -32,6 +32,6 @@ _Standard API will be used, and it has two types:_
 
 **Things to be searched further**<br>
 
-* There are Twitter API libraries for almost any language
+* There are Twitter API libraries for almost any language ([Twitter API Libraries](https://developer.twitter.com/en/docs/developer-utilities/twitter-libraries.html))
 
 
