@@ -6,3 +6,19 @@
 |Week 1 (24-30 Sept)|30.09.2018|Research|Research Twitter API|3|
 |Week 2 (01-07 Oct)|03.10.2018|Research|Watced Git for ages video, practiced on github, and documented key things on git wiki|3|
 |Week 2 (01-07 Oct)|07.10.2018|Prepare Project Proposal|4|
+|Week 3 (08-14 Oct)|13-14.10.2018|Research on tweepy|7|
+|Week 4 (15-21 Oct)|20.10.2018|Gained the twitter API keys and tokens, and work on tweepy|2|
+|Week 4 (15-21 Oct)|20.10.2018|Created Project Plan in MS Project|4|
+|Week 4 (15-21 Oct)|21.10.2018|Dealed with the version related issues on tweepy|5|
+|Week 5 (22-28 Oct)|27.10.2018|Updated issues on Github |3|
+|Week 5 (22-28 Oct)|28.10.2018|Dealed with the version related issues on tweepy (mainly syntax differences) |3|
+|Week 5 (22-28 Oct)|29.10.2018|Updated readme part on Github |1|
+|Week 5 (22-28 Oct)|29.10.2018|Extract data from twitter |3|
+|Week 5 (22-28 Oct)|29.10.2018|Created a custom report on microsoft project |1|
+|Week 5 (22-28 Oct)|29.10.2018|Startes mockup design |2|
+
+
+
+
+
+
