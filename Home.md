@@ -7,6 +7,7 @@ This project enables to analyze tweets via using Twitter API within the scope of
 ***
 
 # :purple_heart: markbis :purple_heart:
+### the heart of your business lies in its marketing 
 
 People are leaving digital traces by using social media platforms such as Facabook, Instagram, Twitter and so on. When these digital traces are processed, they may turn into meaningful information for marketers. And, this project has been designed for reaching the right customer target for marketing campaign activities based on twitter communication data.
 
