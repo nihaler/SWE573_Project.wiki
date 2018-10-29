@@ -1,1 +1,1 @@
-markbis - Marketing Business Intelligence Suite
+markbis - marketing business intelligence suite
