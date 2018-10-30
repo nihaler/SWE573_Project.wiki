@@ -4,11 +4,11 @@
 ###### _the heart of your business lies in its marketing_ <br /><br />
 
 [[:house: Home|Home]]</a><br />
-[[:blue_book:Table of Contents|1. Table of Contents]]</a><br />
-[[:bar_chart: Preparation Phase|2. Preparation Phase]]</a><br />
-[[:telescope: Planning Phase|3. Planning Phase]]</a><br />
-[[:scissors: Design Phase|4. Design Phase]]</a><br />
-[[:clock230: Implementation Phase|5. Implementation Phase]]</a><br />
-[[:golf: Testing and Deployment Phase|6. Testing and Deployment Phase]]</a><br />
-[[:memo: Appendix|Appendix]]</a><br />
+[[Table of Contents|1. Table of Contents]]</a><br />
+[[Preparation Phase|2. Preparation Phase]]</a><br />
+[[Planning Phase|3. Planning Phase]]</a><br />
+[[Design Phase|4. Design Phase]]</a><br />
+[[Implementation Phase|5. Implementation Phase]]</a><br />
+[[Testing and Deployment Phase|6. Testing and Deployment Phase]]</a><br />
+[[Appendix|Appendix]]</a><br />
 
