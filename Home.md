@@ -1,9 +1,9 @@
 ***
-[![5bb714d59ecb0f1f971a768b.png](https://i.postimg.cc/8kHCJ6h6/5bb714d59ecb0f1f971a768b.png)](https://postimg.cc/Btj3Rt7S)
+[![Capture.jpg](https://i.postimg.cc/FzT0c7fF/Capture.jpg)](https://postimg.cc/Pv8Lnfz0)
 ***
 
-# :purple_heart: markbis :purple_heart:
-### the heart of your business lies in its marketing 
+# markbis
+### the heart of your business lies in its marketing :purple_heart::purple_heart:
 
 People are leaving digital traces by using social media platforms such as Facabook, Instagram, Twitter and so on. When these digital traces are processed, they may turn into meaningful information for marketers. And, this project has been designed for reaching the right customer target for marketing campaign activities based on twitter communication data.
 
