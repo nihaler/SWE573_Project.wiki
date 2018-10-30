@@ -1,5 +1,3 @@
-This project enables to analyze tweets via using Twitter API within the scope of SWE573-Software Development Practice course of Software Engineering Master Program at Bogaziçi University.
-
 ***
 [![5bb714d59ecb0f1f971a768b.png](https://i.postimg.cc/8kHCJ6h6/5bb714d59ecb0f1f971a768b.png)](https://postimg.cc/Btj3Rt7S)
 ***
