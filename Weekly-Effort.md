@@ -15,7 +15,7 @@
 |Week 5 (22-28 Oct)|29.10.2018|Updated readme part on Github |1|
 |Week 5 (22-28 Oct)|29.10.2018|Extract data from twitter |3|
 |Week 5 (22-28 Oct)|29.10.2018|Created a custom report on microsoft project |1|
-|Week 5 (22-28 Oct)|29.10.2018|Startes mockup design |2|
+|Week 5 (22-28 Oct)|29.10.2018|Started mockup design |2|
 
 
 
