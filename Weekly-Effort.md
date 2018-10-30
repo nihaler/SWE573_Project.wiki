@@ -12,10 +12,11 @@
 |Week 4 (15-21 Oct)|21.10.2018|Dealed with the version related issues on tweepy|5|
 |Week 5 (22-28 Oct)|27.10.2018|Updated issues on Github |3|
 |Week 5 (22-28 Oct)|28.10.2018|Dealed with the version related issues on tweepy (mainly syntax differences) |3|
-|Week 5 (22-28 Oct)|29.10.2018|Updated readme part on Github |1|
-|Week 5 (22-28 Oct)|29.10.2018|Extract data from twitter |3|
-|Week 5 (22-28 Oct)|29.10.2018|Created a custom report on microsoft project |1|
-|Week 5 (22-28 Oct)|29.10.2018|Started mockup design |2|
+|Week 5 (22-28 Oct)|28.10.2018|Updated readme part on Github |1|
+|Week 6 (29-04 Nov)|29.10.2018|Extract data from twitter |3|
+|Week 6 (29-04 Nov)|29.10.2018|Created a custom report on microsoft project |1|
+|Week 6 (29-04 Nov)|29.10.2018|Started mockup design |2|
+|Week 6 (29-04 Nov)|30.10.2018|Use case scenarios |3|
 
 
 
