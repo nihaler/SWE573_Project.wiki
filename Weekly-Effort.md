@@ -23,7 +23,6 @@
 |Week 9 (19-25 Nov)|19-25.11.2018|work on implementation of web2py|6|
 |Week 10 (26-02 Dec)|01-02.12.2018|work on implementation of web2py|6|
 |Week 11 (03-09 Dec)|08.12.2018|Work on web2py unit test|5|
-|Week 12 (10-16 Dec)|15-16.12.2018|work on implementation of web2py|12|
-|Week 13 (17-23 Dec)|22-23.12.2018|work on implementation of web2py|12|
+|Week 13 (17-23 Dec)|22-23.12.2018|work on implementation of web2py|8|
 
 
