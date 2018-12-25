@@ -17,12 +17,13 @@
 |Week 6 (29-04 Nov)|29.10.2018|Created a custom report on microsoft project |1|
 |Week 6 (29-04 Nov)|29.10.2018|Started mockup design |2|
 |Week 6 (29-04 Nov)|30.10.2018|Use case scenarios |3|
-|Week 7 (05-11 Nov)|XX|XX|3|
-|Week 8 (12-18 Nov)|XX|XX|3|
-|Week 9 (19-25 Nov)|XX|XX|3|
-|Week 10 (26-02 Dec)|XX|XX|3|
-|Week 11 (03-09 Dec)|XX|XX|3|
-|Week 12 (10-16 Dec)|XX|XX|3|
-|Week 13 (17-23 Dec)|XX|XX|3|
+|Week 7 (05-11 Nov)|10.11.2018|UML Diagrams|3|
+|Week 7 (05-11 Nov)|11.11.2018|Extract data from twitter|4|
+|Week 8 (12-18 Nov)|17-18.11.2018|Work on web2py|10|
+|Week 9 (19-25 Nov)|19-25.11.2018|work on implementation of web2py|6|
+|Week 10 (26-02 Dec)|01-02.12.2018|work on implementation of web2py|6|
+|Week 11 (03-09 Dec)|08.12.2018|Work on web2py unit test|5|
+|Week 12 (10-16 Dec)|15-16.12.2018|work on implementation of web2py|12|
+|Week 13 (17-23 Dec)|22-23.12.2018|work on implementation of web2py|12|
 
 
